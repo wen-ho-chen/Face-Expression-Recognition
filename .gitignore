@@ -1,0 +1,16 @@
+# 排除 Python 編譯暫存
+__pycache__/
+*.pyc
+
+# 排除開發環境與系統暫存
+.DS_Store
+.venv/
+venv/
+
+# 【影像與模型防護】
+data/
+datasets/
+*.jpg
+*.png
+*.zip
+*.pth
